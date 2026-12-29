@@ -98,3 +98,6 @@ The project provides useful insights into sales performance and supports data-dr
 **Project Type:** Sales Data Analysis and Visualization
 
 **Developed using:** Python, Excel and Power BI
+## Power BI Dashboard Screenshot
+
+![Sales Dashboard](charts/final output.png)
